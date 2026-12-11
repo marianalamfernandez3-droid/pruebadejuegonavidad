@@ -1,0 +1,657 @@
+{
+ "storagePrefix": "",
+ "skin": "villa",
+ "useNiveles": false,
+ "finalizarActivo": true,
+ "g5Modo": "ahorcado",
+ "juegosActivos": {
+  "g1": true,
+  "g2": true,
+  "g3": false,
+  "g4": true,
+  "g5": true
+ },
+ "intentos": {
+  "g1": 2,
+  "g2": 2,
+  "g3": 2,
+  "g4": 2,
+  "g5": 3
+ },
+ "niveles": [
+  {
+   "id": "n1",
+   "nombre": "Todas",
+   "pctFacil": 50
+  }
+ ],
+ "theme": {
+  "red": "#ee342b",
+  "green": "#466757",
+  "terra": "#f4510b",
+  "cream": "#dbc080"
+ },
+ "texts": {
+  "title": "Ronda Navideña",
+  "fzBtn": "Finalizar partida",
+  "fzT": "¿Seguro que quieres finalizar la partida?",
+  "fzPend": "Aún falta:",
+  "fzYes": "Sí, finalizar",
+  "fzNo": "No, seguir jugando",
+  "cultT": "DATO NAVIDEÑO",
+  "tbT": "JUEGO NAVIDEÑO",
+  "tbHome": "Home",
+  "tbMus": "MÚSICA",
+  "tbFx": "EFECTOS",
+  "tbMenu": "MENÚ",
+  "tbYes": "SÍ",
+  "tbNo": "NO",
+  "hbMus": "MÚSICA",
+  "hbFx": "EFECTOS",
+  "hbMenu": "MENÚ",
+  "gInst": "Instrucciones",
+  "gAtt": "Intentos restantes:",
+  "gAtt2": "Intentos:",
+  "gChk": "Comprobar",
+  "gHint": "Pedir pista (−50 puntos)",
+  "cntQ": "Pregunta {n} de {total}",
+  "cntF": "Fragmento {n} de {total}",
+  "nxtQ": "SIGUIENTE PREGUNTA",
+  "nxtC": "CONTINUAR",
+  "nxtR": "VER RESULTADO",
+  "g3play": "Tocar melodía (audio)",
+  "g3hintp": "Escuchar pista",
+  "g2h1": "🎤 Audios",
+  "g2h2": "🎵Villancicos",
+  "g2au": "Audio {n}",
+  "g2play": "Oír",
+  "g2pick": "Elegir",
+  "g2pickOn": "✔ Elegido",
+  "g2st": "",
+  "g2stSel": "✔ Elegida",
+  "g2stOk": "✅ Resuelta",
+  "g2stRev": "Revelada",
+  "g2act": "🎤 Audio {n} elegido",
+  "g2quit": "Quitar",
+  "g2hint": "Ahora toca la foto del cantante",
+  "g2cnt": "Resueltas {n} de {total}",
+  "g2ok": "✅ ",
+  "g2rev": "❌ Era: ",
+  "g2cant": "Cantante {n}",
+  "qUno": "Les queda {n} intento",
+  "qVar": "Les quedan {n} intentos",
+  "badge": "JUEGO {n} DE {total}",
+  "jaLbl": "Juego activo (los jugadores lo ven y lo juegan)",
+  "jaOff": "Desactivado",
+  "jaOffNote": "Este juego está desactivado: los jugadores no lo verán. Su contenido se conserva.",
+  "jaLast": "Debe haber al menos un juego activo.",
+  "useNv": "Usar niveles",
+  "nvOffWarn": "Los niveles están desactivados: los jugadores no los verán",
+  "nvTit": "Elige tu nivel",
+  "nvNext": "Siguiente",
+  "nvBack": "Atrás",
+  "nvGo": "Comenzar",
+  "nvPick": "Elige un nivel para comenzar.",
+  "nvNone": "Ningún nivel tiene preguntas suficientes, así que no se puede comenzar. Avisa a quien organiza el juego.",
+  "nvEmpty": "El Juego {n} ({nombre}) no tiene preguntas activas.",
+  "nvLack": "No alcanzan las preguntas: {falta}",
+  "nvErr": "No se pudo preparar el sorteo de este nivel. No se inició la partida.",
+  "contNv": " · Nivel {nivel}",
+  "cont": "Continuar partida",
+  "contInfo": "Partida de {nombre}, Juego {juego}, pregunta {n}/{total}",
+  "contInfoT": "Partida de {nombre}: terminó el Juego {juego}",
+  "contAsk": "Tienes una partida en curso.",
+  "pendT": "Partida pendiente",
+  "contNew": "Abandonar",
+  "abMsg": "¿Abandonar la partida? Quedará registrada como abandonada con {puntos} puntos y no podrás retomarla.",
+  "noSto": "⚠ Este navegador no permite guardar la partida: puedes jugar, pero si recargas o sales se perderá.",
+  "pConf": "⚠ Esta partida avanzó o se cerró en otra pestaña. Recarga la página para continuar desde ahí.",
+  "mediaGone": "Algunos audios o imágenes de esta partida ya no están disponibles; la partida continúa.",
+  "welcome": "¡Bienvenidas y bienvenidos a nuestro juego navideño! Prepárense para envolverse con el espíritu navideño",
+  "start": "Nueva PARTIDA",
+  "group": "¿Cuál es el nombre del equipo?",
+  "final": "🎄¡Felicitaciones, {nombre}! Obtuvieron {puntos} puntos de un máximo de {maximo}. ¡Santa estaría muy orgulloso de ustedes!🎁",
+  "end1": "¡Terminaron el Juego {n}!",
+  "end2": "¡Terminaron el Juego {n}!",
+  "end3": "¡Terminaron el Juego {n}!",
+  "end4": "¡Terminaron el Juego {n}!",
+  "endSub": "¿Sabías que…?",
+  "endBtn": "SIGUIENTE JUEGO →",
+  "finSub": "🎉 ¡FIESTA CRIOLLA! 🎉",
+  "finRec": "🏅 ¡NUEVO RÉCORD! 🏅",
+  "finPl": "Equipo: {nombre}",
+  "finBtn": "🏆 VER HIGH SCORES",
+  "g3def": "Escucha el audio: ¿qué género musical es?",
+  "inph": "Escribe aquí tu respuesta",
+  "thJuego": "Juego",
+  "thGan": "Ganados",
+  "thDes": "Descontados",
+  "thPis": "De ellos, pistas",
+  "coverRec": "🏆 RÉCORDS",
+  "coverHow": "❓ CÓMO JUGAR",
+  "menuRec": "🏆 Récords",
+  "menuHow": "❓ Cómo jugar",
+  "howT": "❓ CÓMO JUGAR",
+  "howOk": "ENTENDIDO",
+  "how": "1. Pulsa COMENZAR A JUGAR y escriban el nombre del grupo.\n2. Son 4 juegos: Trivia, ¿Qué villancico es? , completa la canción y ¿Qué es? \n3. Cada acierto suma 100 puntos y cada error resta 50.\n4. Las pistas cuestan 50 puntos.\n5. Al final verán su puntaje y la tabla HIGH SCORES.",
+  "g5ph": "¿Qué es?",
+  "g5Hint": "Pista:",
+  "g5HintN": "Pista {n}:",
+  "g5Ans": "Era: {respuesta}",
+  "end5": "¡Terminaron el Juego {n}!",
+  "menuNew": "🎮 Nueva partida",
+  "menuClose": "Cerrar",
+  "noAudio": "Falta el audio",
+  "pausa": "⏸ Pausar",
+  "g2fl": "⚠ Falló · ",
+  "hudJ": "EQUIPO",
+  "hudP": "PUNTOS",
+  "hudH": "HI-SCORE",
+  "contGo": "Continuar",
+  "intUno": "1 intento",
+  "intVar": "{n} intentos",
+  "nomPh": "Tu nombre",
+  "nomErr": "Escribe tu nombre para continuar.",
+  "resetMsg": "¿Empezar una partida nueva desde cero?",
+  "nvSin": "Sin preguntas en juego {juegos}",
+  "nvFaltan": "Faltan {n} {tipo}",
+  "nvJg": "Juego {juego}: {n} {tipo}",
+  "nvFac1": "fácil",
+  "nvFacN": "fáciles",
+  "nvDif1": "difícil",
+  "nvDifN": "difíciles",
+  "finScT": "{puntos} / {maximo} puntos · {pct}",
+  "finTot": "Total",
+  "finMG": "Ganados",
+  "finMD": "Descontados",
+  "finMP": "Pistas",
+  "finMN": "Neto",
+  "netSend": "Guardando el resultado…",
+  "netOk": "✅ Resultado registrado correctamente en el registro en línea.",
+  "netFail": "⚠ El resultado NO se registró en línea. Quedó guardado en este navegador y se reenviará solo la próxima vez que se abra el juego con conexión. También puede pulsar «Reintentar».",
+  "netLoc": "Resultado guardado solo en este navegador. El registro en línea no está configurado, así que otros dispositivos no lo verán.",
+  "netNo": "⚠ El resultado NO se pudo guardar. Pulsa «Reintentar».",
+  "netRetry": "Reintentar",
+  "rkBest": "⭐ Tu mejor resultado: {puntos} puntos.",
+  "rkIn": "Estás en el puesto {pos} del TOP 10.",
+  "rkOut": "Quedaste fuera del TOP 10 (puesto {pos}).",
+  "rkRec": "🌟 ¡Nuevo récord personal! Superaste tu mejor resultado anterior.",
+  "rkW1": "El registro en línea no está configurado.",
+  "rkW2": "El resultado no se registró en línea.",
+  "rkW3": "No hay conexión o el servidor no responde.",
+  "rkWait": "Consultando el ranking…",
+  "rkFailB": "⚠ No se pudo consultar el ranking.",
+  "rkFailT": "No se puede saber tu posición.",
+  "rkLoc": "⭐ Tu mejor resultado en este navegador: {puntos} puntos.",
+  "rkRecLoc": "🌟 ¡Nuevo récord personal en este navegador!",
+  "hsT": "HIGH SCORES",
+  "hsSub": "TOP 10 · MEJORES PARTIDAS",
+  "hsBtn": "NUEVA PARTIDA",
+  "hsNoOn": "Récords de este navegador. El registro en línea no está configurado, así que no aparecen jugadores de otros dispositivos.",
+  "hsLoad": "Cargando récords en línea…",
+  "hsFailB": "⚠ No se pudieron cargar los resultados en línea.",
+  "hsFail": "Se muestran solo los de este navegador y la tabla puede estar desactualizada.",
+  "hsFailPos": "No se puede saber tu posición ahora.",
+  "hsRetry": "Reintentar carga",
+  "hsRev": "Revisa el nombre del juego en el Editor (Publicar → Registro en línea).",
+  "hsOk": "Récords de todos los dispositivos. TOP 10 de \"Ronda Navideña\": la mejor partida de cada jugador.",
+  "hsEmpty": "¡Sé el primero en entrar en la tabla!",
+  "hsYou": "TÚ · #{pos}",
+  "hsOf": "de {total} jugadores",
+  "hsMe": "◀ TÚ",
+  "g5lph": "Escribe una letra"
+ },
+ "names": [
+  "Trivia Navideña",
+  "¿Qué villancico es?",
+  "Reconoce el género musical",
+  "Completa la canción",
+  "Zoom: ¿qué es?"
+ ],
+ "inst": [
+  "Lean la pregunta y las alternativas. El grupo responde en voz alta y usted pulsa la alternativa elegida. Hay {intentos}.",
+  "Escuchen los audios (puede repetirlos). Elijan un audio y el nombre de cada villancico. Cada audio tiene {intentos}.",
+  "Pulse ▶ para escuchar. El grupo dice el género y usted lo marca. Si piden una pista se descuentan 50 puntos y queda un solo intento.",
+  "Lean el fragmento. El grupo dice la palabra que falta y usted la escribe. Con pista (−50) aparecen alternativas y queda un solo intento.",
+  "Mira la foto ampliada. El grupo dice qué es y usted lo escribe. Hay {intentos}. Si piden una pista se descuentan 50 puntos y queda un solo intento."
+ ],
+ "cover": {
+  "id": "mmwy5nbky8084",
+  "name": "39b94e67b72156a364c7271805b25098.gif",
+  "type": "image/gif",
+  "path": "assets/mmwy5nbky8084.gif"
+ },
+ "coverP": {
+  "id": "mmwvlp1m5398",
+  "name": "OIP (1).webp",
+  "type": "image/webp",
+  "path": "assets/mmwvlp1m5398.webp"
+ },
+ "coverL": null,
+ "snd": {
+  "music": null,
+  "playlist": [
+   {
+    "id": "mmwzr8urf20060",
+    "name": "Deck the Halls - Instrumental Christmas Music Violin & Orchestra.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzr8urf20060.mp3"
+   }
+  ],
+  "order": "seq",
+  "fxOk": [
+   {
+    "id": "mmwznjaw832230",
+    "name": "jojojojo.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwznjaw832230.mp3"
+   },
+   {
+    "id": "mmwzq4c1f65390",
+    "name": "renos Navidad, campanas Navideñas.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzq4c1f65390.mp3"
+   },
+   {
+    "id": "mmwzq4c1q11921",
+    "name": "🎅🏽 [EFECTO DE SONIDO] Cascabeles NAVIDEÑOS - cascabeles de navidad 🎄.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzq4c1q11921.mp3"
+   },
+   {
+    "id": "mmwzq6eal48510",
+    "name": "tonos de Navidad efecto de sonido (christmas ringtones sound effect.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzq6eal48510.mp3"
+   },
+   {
+    "id": "mmwzqdvvm59660",
+    "name": "feliz-navidad_bRns190x.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzqdvvm59660.mp3"
+   }
+  ],
+  "fxBad": [
+   {
+    "id": "mmwzr43o471472",
+    "name": "mc_qwK8fZqN.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzr43o471472.mp3"
+   },
+   {
+    "id": "mmwzr43nl14100",
+    "name": "2_TmIRVM5N.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzr43nl14100.mp3"
+   },
+   {
+    "id": "mmwzr43nx36261",
+    "name": "1_eiFs5NfV.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzr43nx36261.mp3"
+   }
+  ],
+  "vfxOk": true,
+  "vfxBad": true,
+  "musicScreens": {
+   "home": true,
+   "group": true,
+   "g1": false,
+   "g3": false,
+   "g4": false,
+   "g5": false,
+   "trans": true,
+   "final": true,
+   "hs": true
+  },
+  "musicOn": true,
+  "musicVol": 2,
+  "fxVol": 70,
+  "fx": {
+   "ok": null,
+   "bad": null,
+   "hint": null,
+   "game": null,
+   "record": {
+    "id": "mmxhzvfgr2207",
+    "name": "victory_6.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmxhzvfgr2207.mp3"
+   },
+   "final": {
+    "id": "mmxi03cvs4600",
+    "name": "silent-night-instrumental_3x4UpR4C.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmxi03cvs4600.mp3"
+   }
+  }
+ },
+ "online": {
+  "url": "https://script.google.com/macros/s/AKfycbzs5PT0hDDv9A_bu63Ov6d1xtrAKLVgyEi00FsZDcyFcovRbdw5eLnXSaBIHQybNsV9Ug/exec",
+  "game": "Juego Navidad"
+ },
+ "msgs": {
+  "words": [
+   "¡WOW!",
+   "¡MUY BIEN!",
+   "¡EXCELENTE!",
+   "¡BRAVO!"
+  ],
+  "okZ": "{palabra} ¡Correcto! +100 puntos",
+  "badZ1": "Todavía no. {quedan}.",
+  "badZ2": "Se acabaron los intentos. Era: {respuesta}",
+  "okQ": "{palabra} +100 puntos",
+  "okM": "{palabra} El Audio {n} es {nombre}. +100 puntos",
+  "badQ1": "Todavía no. −50 puntos. {quedan}.",
+  "badQ2": "No era. −50 puntos. La respuesta correcta era: {respuesta}",
+  "badM1": "Esa pareja no es. −50 puntos. {quedan} con ese audio.",
+  "badM2": "Se acabaron los intentos. El Audio {n} era {nombre}. −50 puntos",
+  "hint": "Pista usada: −50 puntos. Ahora queda un solo intento.",
+  "hintZ": "Pista usada: −50 puntos. {quedan}.",
+  "okH": "{palabra} ¡Completaste la palabra! Era: {respuesta}. +100 puntos",
+  "badH1": "Esa letra no está o ya la probaste. {quedan}.",
+  "badH2": "Se completó el muñeco. La palabra era: {respuesta}. −50 puntos"
+ },
+ "tx": {
+  "tbT": {
+   "f": "courier"
+  },
+  "group": {
+   "f": "courier"
+  },
+  "cont": {
+   "sz": 85,
+   "c": null,
+   "bg": "#b60c14",
+   "lh": 1.55
+  },
+  "start": {
+   "sz": 95,
+   "c": "#ffffff",
+   "bg": "#004f9c",
+   "r": null,
+   "f": "courier"
+  },
+  "welcome": {
+   "al": "center"
+  },
+  "coverRec": {
+   "sz": 110,
+   "f": "courier",
+   "bg": "#a8142c"
+  },
+  "coverHow": {
+   "f": "courier",
+   "lh": 1.35,
+   "sz": 100
+  },
+  "title": {
+   "al": "center"
+  },
+  "g1q": {
+   "al": "center",
+   "f": "trebuchet",
+   "sz": 95
+  },
+  "final": {
+   "bg": null,
+   "c": "#ede3e3",
+   "al": "center",
+   "sz": 80,
+   "b": "y"
+  },
+  "tbName": {
+   "f": "courier"
+  }
+ },
+ "typo": {
+  "t": {
+   "f": "def",
+   "fb": "serif",
+   "sz": 100,
+   "lh": null,
+   "file": null
+  },
+  "q": {
+   "f": "def",
+   "fb": "sans",
+   "sz": 100,
+   "lh": null,
+   "file": null
+  },
+  "b": {
+   "f": "def",
+   "fb": "sans",
+   "sz": 100,
+   "lh": null,
+   "file": null
+  }
+ },
+ "design": {
+  "arcade": true,
+  "pieces": [],
+  "scr": {
+   "cover": {},
+   "group": {},
+   "g1": {},
+   "g2": {},
+   "g3": {},
+   "g4": {},
+   "g5": {},
+   "t": {},
+   "final": {},
+   "hs": {}
+  },
+  "cursor": "arbol",
+  "team": true
+ },
+ "facts": [],
+ "memes": [],
+ "g1": [
+  {
+   "id": "j1-n3p1a7xq",
+   "activa": true,
+   "dif": "",
+   "tag": "",
+   "q": "¿En qué ciudad de Italia nació el panettone, el pan dulce que en el Perú acompaña la taza de chocolate navideño?",
+   "ans": "Milán",
+   "alts": [
+    "Roma",
+    "Venecia"
+   ],
+   "note": "El panettone es originario de Milán, en el norte de Italia, y hoy es un clásico de la Navidad en muchos países, entre ellos el Perú.",
+   "fija": true
+  },
+  {
+   "id": "j1-r8k2m5wd",
+   "activa": true,
+   "dif": "",
+   "tag": "",
+   "q": "Según el poema clásico \"Una visita de San Nicolás\" (1823), ¿cuántos renos tiran del trineo de Santa Claus, sin contar a Rodolfo?",
+   "ans": "Ocho",
+   "alts": [
+    "Seis",
+    "Diez"
+   ],
+   "note": "En ese poema aparecen ocho renos con nombre propio. Rodolfo, el de la nariz roja, se sumó mucho después, en 1939, en una historia creada por Robert L. May.",
+   "fija": true
+  },
+  {
+   "id": "j1-t6v9c4ze",
+   "activa": true,
+   "dif": "",
+   "tag": "",
+   "q": "La flor de Nochebuena (poinsettia), tan usada como adorno navideño, es originaria de un país de América. ¿De cuál?",
+   "ans": "México",
+   "alts": [
+    "Colombia",
+    "Estados Unidos"
+   ],
+   "note": "La flor de Nochebuena es originaria de México. Su nombre en inglés, poinsettia, viene de Joel Poinsett, el primer embajador de Estados Unidos en ese país, que la llevó a su tierra en 1825.",
+   "fija": true
+  }
+ ],
+ "g2": [
+  {
+   "name": "Feliz Navidad",
+   "photo": null,
+   "audio": {
+    "id": "mmwzqdvvm59660",
+    "name": "feliz-navidad_bRns190x.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzqdvvm59660.mp3"
+   },
+   "activa": true,
+   "dif": "",
+   "fija": true,
+   "note": "\"Feliz Navidad\" es una canción navideña bilingüe compuesta e interpretada por el puertorriqueño José Feliciano, lanzada en 1970."
+  },
+  {
+   "name": "Deck the Halls",
+   "photo": null,
+   "audio": {
+    "id": "mmwzr8urf20060",
+    "name": "Deck the Halls - Instrumental Christmas Music Violin & Orchestra.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmwzr8urf20060.mp3"
+   },
+   "activa": true,
+   "dif": "",
+   "fija": true,
+   "note": "\"Deck the Halls\" es un villancico en inglés cuya melodía viene de una canción galesa del siglo XVI, \"Nos Galan\"."
+  },
+  {
+   "name": "Silent Night",
+   "photo": null,
+   "audio": {
+    "id": "mmxi03cvs4600",
+    "name": "silent-night-instrumental_3x4UpR4C.mp3",
+    "type": "audio/mpeg",
+    "path": "assets/mmxi03cvs4600.mp3"
+   },
+   "activa": true,
+   "dif": "",
+   "fija": true,
+   "note": "\"Silent Night\" es la versión en inglés de \"Noche de paz\" (\"Stille Nacht\"), estrenada en 1818 en Oberndorf, Austria."
+  }
+ ],
+ "g3": [
+  {
+   "q": "",
+   "ans": "Vals peruano",
+   "alts": [
+    "Marinera",
+    "Festejo"
+   ],
+   "audio": null,
+   "hint": null,
+   "activa": true,
+   "dif": ""
+  }
+ ],
+ "g4": [
+  {
+   "id": "j4-m1a8q3pz",
+   "activa": true,
+   "dif": "",
+   "frag": "Ande, ande, ande, la marimorena\nande, ande, ande, que es la Nochebuena.",
+   "ans": "Nochebuena",
+   "alts": [
+    "Nochevieja",
+    "Epifanía"
+   ],
+   "fija": true
+  },
+  {
+   "id": "j4-k7d2w9ux",
+   "activa": true,
+   "dif": "",
+   "frag": "Joy to the world, the Lord is come\nLet earth receive her King",
+   "ans": "King",
+   "alts": [
+    "Child",
+    "Prince"
+   ],
+   "fija": true
+  },
+  {
+   "id": "j4-b4h6s1ny",
+   "activa": true,
+   "dif": "",
+   "frag": "Arre, borriquito, vamos a Belén\nque mañana es fiesta y al otro también.",
+   "ans": "fiesta",
+   "alts": [
+    "boda",
+    "Navidad"
+   ],
+   "fija": true
+  }
+ ],
+ "g5": [
+  {
+   "activa": true,
+   "dif": "",
+   "photo": {
+    "id": "emjreno1a",
+    "name": "emoji-reno.svg",
+    "type": "image/svg+xml",
+    "path": "assets/emjreno1a.svg"
+   },
+   "zx": 0.5,
+   "zy": 0.5,
+   "zoom": 3,
+   "ans": "RENO",
+   "acc": "reno de navidad\nrenos",
+   "hints": [
+    "Tiene astas grandes y, según la tradición, tira del trineo de Santa Claus."
+   ],
+   "fija": true
+  },
+  {
+   "activa": true,
+   "dif": "",
+   "photo": {
+    "id": "emjarbol2b",
+    "name": "emoji-arbol.svg",
+    "type": "image/svg+xml",
+    "path": "assets/emjarbol2b.svg"
+   },
+   "zx": 0.5,
+   "zy": 0.5,
+   "zoom": 3,
+   "ans": "Árbol navideño",
+   "acc": "arbol de navidad\narbolito de navidad\narbol navideno",
+   "hints": [
+    "Se arma en casa, se llena de luces y esferas, y debajo se dejan los regalos."
+   ],
+   "fija": true
+  },
+  {
+   "activa": true,
+   "dif": "",
+   "photo": {
+    "id": "emjtrin3c",
+    "name": "emoji-trineo.svg",
+    "type": "image/svg+xml",
+    "path": "assets/emjtrin3c.svg"
+   },
+   "zx": 0.5,
+   "zy": 0.5,
+   "zoom": 3,
+   "ans": "TRINEO",
+   "acc": "",
+   "hints": [
+    "Se desliza sobre la nieve y, según la leyenda, Santa Claus lo usa para repartir regalos."
+   ],
+   "fija": true
+  }
+ ],
+ "perGame": {
+  "g1": 3,
+  "g2": 3,
+  "g3": 1,
+  "g4": 3,
+  "g5": 3
+ },
+ "pick": "fix"
+}
